@@ -1,0 +1,19 @@
+[package]
+name = "backend"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+axum = { version = "0.7", features = ["multipart"] }
+tokio = { version = "1", features = ["full"] }
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+reqwest = { version = "0.11", features = ["json"] }
+sqlx = { version = "0.7", features = ["runtime-tokio-native-tls", "sqlite"] }
+isideload = { version = "0.2.22", features = ["fs-storage"] }
+uuid = { version = "1", features = ["v4"] }
+tower-http = { version = "0.5", features = ["cors", "fs"] }
+rustls = { version = "0.23", features = ["aws_lc_rs"] }
+zip = { version = "8.3", features = ["deflate"], default-features = false }
+plist = "1.8"
+bcrypt = "0.15"

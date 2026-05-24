@@ -1,0 +1,18 @@
+services:
+  anisette:
+    image: dadoum/anisette-v3-server:latest
+    container_name: anisette-v3
+    user: root
+    environment:
+      - HOME=/home/Alcoholic
+    ports:
+      - "6969:6969"
+    privileged: true
+    security_opt:
+      - seccomp:unconfined
+    volumes:
+      - anisette-v3_data:/home/Alcoholic/.config/anisette-v3/lib/
+    restart: always
+
+volumes:
+  anisette-v3_data:
